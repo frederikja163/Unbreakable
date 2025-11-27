@@ -1,0 +1,6 @@
+execute if score @s unbreakable_toggle matches 1..1 run tellraw @s [{text: "[Unbreakable] ", color: gray}, {text:"Your items can break. To turn your items unbreakable write '", color:white}, {text:"/trigger unbreakable", color:"dark_gray", underlined: true, click_event:{action:"run_command", command:"/trigger unbreakable"}, hover_event:{action:"show_text", value:"/trigger unbreakable"}}, {text:"'", color:white}]
+execute if score @s unbreakable_toggle matches 1..1 run scoreboard players set @s unbreakable 0
+execute if score @s unbreakable_toggle matches 0..0 run tellraw @s [{text: "[Unbreakable] ", color: gray}, {text:"Your items can no longer break. To turn your items breakable write '", color:white}, {text:"/trigger unbreakable", color:"dark_gray", underlined: true, click_event:{action:"run_command", command:"/trigger unbreakable"}, hover_event:{action:"show_text", value:"/trigger unbreakable"}}, {text:"'", color:white}]
+execute if score @s unbreakable_toggle matches 0..0 run scoreboard players set @s unbreakable 1
+scoreboard players operation @s unbreakable_toggle = @s unbreakable
+scoreboard players set @s unbreakable 0

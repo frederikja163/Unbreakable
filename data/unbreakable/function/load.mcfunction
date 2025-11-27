@@ -1,0 +1,3 @@
+scoreboard objectives add unbreakable trigger
+scoreboard objectives add unbreakable_initialized dummy
+scoreboard objectives add unbreakable_toggle dummy
